@@ -1,0 +1,10 @@
+{
+    "twocaptcha_api_key": "",
+    "sitekey": "0x4AAAAAAA6vnrvBCtS4FAl-",
+    "faucet_url": "https://irys.xyz/api/faucet",
+    "pause_between_wallets": 30,
+    "max_captcha_attempts": 2,
+    "captcha_check_interval": 10,
+    "use_proxy": true,
+    "rotate_headers": true
+}
