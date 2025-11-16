@@ -25,7 +25,7 @@ def load_proxies():
         print(f"Найдено {len(proxies)} прокси")
         return proxies
     except FileNotFoundError:
-        print("Предупреждение: файл proxy.txt не найден, работаем без прокси")
+        print("Warning: файл proxy.txt не найден, работаем без прокси")
         return []
     except Exception as e:
         print(f"Ошибка при чтении proxy.txt: {e}")
